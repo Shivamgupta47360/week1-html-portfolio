@@ -1,6 +1,6 @@
 # Shivam Gupta Portfolio
 
-A single-page HTML portfolio created for Week One of the Web Development Winter Internship.
+A responsive student portfolio built with semantic HTML and a separate CSS stylesheet for the Web Development Winter Internship.
 
 ## Page sections
 
@@ -13,9 +13,13 @@ A single-page HTML portfolio created for Week One of the Web Development Winter 
 
 ## Run locally
 
-Open `index.html` in a web browser. The page uses embedded CSS and an inline SVG avatar, so it does not need a build step or separate image assets.
+Open index.html in a browser. The page links to styles.css and loads the Inter font from Google Fonts, with system fonts as a fallback.
 
-The contact form is a visual front-end demo and is not connected to a message delivery service. The project cards are concepts for this assignment, not claims of completed products.
+The contact form is a front-end demo and is not connected to a message delivery service. The project cards are concepts for this assignment, not claims of completed products.
+
+## Responsive styling
+
+CSS Grid places three project cards across on wide screens. At 700px and below, the cards, hero, and contact section switch to one column. A second breakpoint adjusts spacing and heading size on screens 380px and narrower. Navigation and buttons include hover and keyboard focus states.
 
 ## Reference
 
