@@ -8,6 +8,16 @@
   --surface: #ffffff;
 }
 
+body[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e8eef7;
+  --muted: #b7c3d2;
+  --teal: #70d4d0;
+  --paper: #101722;
+  --line: #344355;
+  --surface: #1b2735;
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 "Inter", "Segoe UI", Arial, sans-serif; }
@@ -44,6 +54,20 @@ textarea { min-height: 118px; resize: vertical; }
 button { width: max-content; padding: 11px 18px; border: 0; border-radius: 9px; background: var(--teal); color: #fff; font: inherit; font-weight: 700; cursor: pointer; transition: background .2s ease, transform .2s ease, box-shadow .2s ease; }
 button:hover { transform: translateY(-2px); background: #06696e; box-shadow: 0 8px 18px #087e8330; }
 .note { color: var(--muted); font-size: .88rem; }
+.theme-toggle { padding: 9px 13px; background: var(--ink); color: var(--surface); font-size: .88rem; }
+body[data-theme="dark"] .theme-toggle { background: #d9e6f3; color: #17243a; }
+body[data-theme="dark"] .hero { background: linear-gradient(135deg, #173a40, #1b2735 72%); }
+body[data-theme="dark"] .card { background: #202f40; }
+body[data-theme="dark"] .chips li { border-color: #39595e; background: #203a3d; color: #b9eeee; }
+body[data-theme="dark"] input, body[data-theme="dark"] textarea { border-color: #526477; background: #111b27; color: var(--ink); }
+.form-message { min-height: 0; margin: -8px 0 0; color: #b42318; font-size: .92rem; font-weight: 600; }
+.form-message:empty { display: none; }
+.form-message.success { color: #087e48; }
+body[data-theme="dark"] .form-message { color: #ffaaa3; }
+body[data-theme="dark"] .form-message.success { color: #8ce0af; }
+.back-to-top { position: fixed; right: 24px; bottom: 24px; z-index: 5; box-shadow: 0 8px 20px #17243a33; }
+.back-to-top span { font-size: .85rem; }
+@media (max-width: 700px) { .theme-toggle { align-self: flex-start; } }
 footer { padding: 24px 0; background: var(--ink); color: #e6eff2; text-align: center; }
 footer p { margin: 0; }
 
